@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbershop - Login</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">   
+
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+    </style>
+    <style>
+        
+        * {
+            
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body, html {
+            height: 100%;
+            font-family: 'Outfit', sans-serif;
+            background-color: #28b6fc; 
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+        }
+
+        
+        .top-bar {
+            background-color: #ffffff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 3rem;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            width: 100%;
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #28b6fc;
+            font-family: 'Times New Roman', Times, serif; 
+        }
+
+        .user-actions .btn {
+            padding: 0.6rem 1.2rem;
+            border: 1px solid #28b6fc;
+            border-radius: 1px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 0.9rem;
+            margin-left: 0.5rem;
+        }
+
+        .user-actions .btn-primary {
+            background-color: #28b6fc;
+            color: #ffffff;
+        }
+
+        .user-actions .btn-secondary {
+            background-color: #ffffff;
+            color: #28b6fc;
+        }
+
+    
+        .login-container {
+            flex: 1; 
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .brand-title {
+            color: #ffffff;
+            font-family: 'outfit', sans-serif; 
+            font-size: 2.5rem;
+            letter-spacing: 0.5rem; 
+            margin-bottom: 2rem;
+            text-transform: uppercase;
+        }
+
+        .login-card {
+            background-color: #ffffff;
+            border-radius: 3px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            padding: 2.5rem;
+            width: 100%;
+            max-width: 420px;
+            text-align: left;
+        }
+
+        .login-card h2 {
+            font-size: 1.8rem;
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+
+        .login-card p {
+            color: #888;
+            margin-bottom: 2rem;
+        }
+
+        .tabs {
+            display: flex;
+            margin-bottom: 1.5rem;
+        }
+
+        .tabs .tab {
+            text-decoration: none;
+            padding: 0.7rem 1.2rem;
+            font-weight: bold;
+            border-radius: 1px;
+            color: #999;
+            margin-right: 0.5rem;
+        }
+
+        .tabs .tab.active {
+            background-color: #28b6fc;
+            color: #ffffff;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: bold;
+            color: #555;
+            margin-bottom: 0.5rem;
+        }
+
+        .input-with-icon {
+            position: relative;
+        }
+
+        .input-with-icon .icon {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            left: 15px;
+            color: #aaa;
+        }
+
+        .input-with-icon .eye-icon {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            right: 15px;
+            color: #aaa;
+            cursor: pointer;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 0.8rem 1rem 0.8rem 3rem; 
+            border: 1px solid #ddd;
+            border-radius: 1px;
+            font-size: 1rem;
+        }
+
+        
+        .form-group input[type="password"] {
+            padding-right: 3rem; 
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 0.9rem;
+            border: none;
+            border-radius: 1px;
+            background-color: #28b6fc;
+            color: #ffffff;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn-submit:hover {
+            background-color: #28b6fc;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="top-bar">
+        <div class="logo">Bᵤₗₗ Sₕᵢₜ</div>
+        <nav class="user-actions">
+            <button class="btn btn-primary">Login</button>
+            <button class="btn btn-secondary">Cadastrar-se</button>
+        </nav>
+    </header>
+
+    <main class="login-container">
+        
+        <h1 class="brand-title">BARBERSHOP</h1>
+
+        <div class="login-card">
+            <h2>Autenticação</h2>
+            <p>Faça login ou crie uma nova conta.</p>
+
+            <div class="tabs">
+                <a href="#" class="tab active">Login</a>
+                <a href="#" class="tab">Cadastro</a>
+            </div>
+
+            <form>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <div class="input-with-icon">
+                        <i class="fas fa-envelope icon"></i>
+                        <input type="email" id="email" placeholder="zecapaugordinho@email.com">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Senha</label>
+                    <div class="input-with-icon">
+                        <i class="fas fa-lock icon"></i>
+                        <input type="password" id="password" placeholder="••••••••••••••">
+                        <i class="fas fa-eye eye-icon"></i>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-submit">Entrar</button>
+            </form>
+        </div>
+    </main>
+
+</body>
+</html>
